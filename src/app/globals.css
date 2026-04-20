@@ -1,0 +1,116 @@
+@import "tailwindcss";
+
+@theme {
+  /* DreamsTour brand colors */
+  --color-primary: #CF3425;
+  --color-primary-hover: #b82e1f;
+  --color-secondary: #98AA30;
+  --color-secondary-hover: #85961f;
+  --color-info: #155EEF;
+  --color-success: #04BD6C;
+  --color-warning: #FFCA18;
+  --color-danger: #FF0000;
+
+  /* Grays */
+  --color-dark: #212E47;
+  --color-body-text: #4E5561;
+  --color-muted: #677788;
+  --color-heading: #111827;
+  --color-light-bg: #E4EBF1;
+  --color-border: #E5E7EB;
+
+  /* Additional accent colors */
+  --color-cyan: #06AED4;
+  --color-teal: #0E9384;
+  --color-purple: #6938EF;
+  --color-pink: #DD2590;
+  --color-orange: #E04F16;
+
+  /* Typography */
+  --font-sans: var(--font-ibm-plex-sans), "IBM Plex Sans", sans-serif;
+
+  /* Border radius */
+  --radius-pill: 40px;
+  --radius-card: 10px;
+  --radius-sm: 5px;
+
+  /* Shadows */
+  --shadow-card: 0px 4px 24px 0px rgba(194, 194, 194, 0.25);
+  --shadow-dropdown: 0px 4px 13px -2px rgba(19, 16, 34, 0.06);
+  --shadow-standard: 0px 4.4px 20px -1px rgba(19, 16, 34, 0.05);
+}
+
+/* Base styles */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.5;
+  color: #4E5561;
+  background-color: #fff;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: #111827;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+h1 { font-size: 36px; }
+h2 { font-size: 32px; }
+h3 { font-size: 28px; }
+h4 { font-size: 24px; }
+h5 { font-size: 20px; }
+h6 { font-size: 16px; }
+
+@media (max-width: 991px) {
+  body { font-size: 15px; }
+  h1 { font-size: 32px; }
+  h2 { font-size: 28px; }
+  h3 { font-size: 24px; }
+  h4 { font-size: 20px; }
+  h5 { font-size: 18px; }
+  h6 { font-size: 15px; }
+}
+
+@media (max-width: 767px) {
+  body { font-size: 14px; }
+  h1 { font-size: 26px; }
+  h2 { font-size: 24px; }
+  h3 { font-size: 22px; }
+  h4 { font-size: 18px; }
+  h5 { font-size: 16px; }
+  h6 { font-size: 14px; }
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Header transition */
+header {
+  transition: all 0.5s;
+}
+
+/* Page loader animation */
+@keyframes rotation {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Utility: primary button */
+.btn-primary-dt {
+  background-color: #CF3425;
+  color: #fff;
+  border-radius: 40px;
+  padding: 9px 16px;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+.btn-primary-dt:hover {
+  background-color: #b82e1f;
+}
